@@ -1,0 +1,21 @@
+# Food Delivery Mobile Application Requirements
+
+- Expo Router route architecture;
+- Android and iOS target;
+- restaurant and menu catalogue;
+- loading, empty, error and retry states;
+- cart with restaurant-boundary rule;
+- derived totals;
+- checkout validation;
+- repeated-submit protection;
+- fictional sign-in or profile state;
+- contextual location permission and manual fallback;
+- local order notification;
+- offline queue with client request IDs;
+- retry classification and attention state;
+- accessibility labels and touch-target review;
+- device test matrix;
+- performance evidence;
+- EAS development, preview and production plan;
+- runtime update compatibility and rollback plan;
+- README, case study and oral defence.

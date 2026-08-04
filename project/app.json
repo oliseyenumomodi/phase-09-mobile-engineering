@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Food Delivery Lab",
+    "slug": "phase-9-food-delivery-lab",
+    "scheme": "fooddeliverylab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-router",
+      ["expo-location", {
+        "locationWhenInUsePermission": "Allow Food Delivery Lab to use your location once to assist delivery address entry."
+      }],
+      ["expo-notifications", {
+        "defaultChannel": "orders"
+      }]
+    ],
+    "android": {
+      "package": "dev.oliseyenum.fooddeliverylab",
+      "versionCode": 1
+    },
+    "ios": {
+      "bundleIdentifier": "dev.oliseyenum.fooddeliverylab",
+      "buildNumber": "1"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    }
+  }
+}
