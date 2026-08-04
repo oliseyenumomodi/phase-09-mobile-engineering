@@ -1,16 +1,35 @@
-# Food Delivery Mobile Application — Starter
+# Food Delivery Mobile Application
 
-This is the clean learner starting point for Phase 09.
+A fictional Expo SDK 57 and React Native capstone for Android and iOS.
 
-## Goal
+## Features
+- Expo Router tabs and dynamic routes;
+- restaurant and menu catalogue;
+- cart and derived totals;
+- checkout with duplicate-submit protection;
+- foreground-location assistance with denied-state fallback;
+- local order reminder;
+- fictional order confirmation;
+- offline queue domain rules;
+- accessibility labels and touch-target planning;
+- development, preview and production EAS profiles;
+- dependency-free domain tests.
 
-Build the **Food Delivery Mobile Application** while following the module-based tags and capstone milestones.
+## Install
+```bash
+npm install
+npx expo install --fix
+```
 
-## Required evidence
+## Run
+```bash
+npm start
+```
 
-- implementation;
-- tests or validation;
-- setup guide;
-- architecture or workflow notes;
-- known limitations;
-- final case study.
+## Logic tests
+```bash
+npm run test:logic
+```
+
+## Important limitations
+The app uses fictional restaurants and simulated orders. It has no real authentication, payment processing, dispatch or delivery backend.
